@@ -1,0 +1,24 @@
+{
+  "title": "Toggle AirPods Pro Noise Control (Cmd+0)",
+  "rules": [
+    {
+      "description": "Cmd+0 toggles AirPods Pro between Transparency and Active Noise Cancellation",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "0",
+            "modifiers": {
+              "mandatory": ["command"]
+            }
+          },
+          "to": [
+            {
+              "shell_command": "REPLACED_BY_INSTALL_SH"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
